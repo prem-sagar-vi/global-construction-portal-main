@@ -1,0 +1,38 @@
+import type { SiteRecord } from "./types";
+
+export const siteRecords: SiteRecord[] = [
+  {
+    siteId: "site-001",
+    companyId: "company-demo-001",
+    clientId: "client-demo-001",
+    siteCode: "SITC-0001",
+    siteName: "ULTRA TECH CEMENT LIMITED",
+    location: "Cement plant",
+    address: null,
+    city: "Bangalore",
+    state: "Karnataka",
+    pincode: null,
+    contractStartDate: "2024-01-01",
+    contractEndDate: "2027-03-31",
+    status: "ACTIVE",
+    createdAt: null,
+    updatedAt: null,
+  },
+  {
+    siteId: "site-002",
+    companyId: "company-demo-001",
+    clientId: "client-demo-001",
+    siteCode: "SITC-0002",
+    siteName: "ULTRA TECH CEMENT LIMITED SUPPLY",
+    location: "Supply yard",
+    address: null,
+    city: "Bangalore",
+    state: "Karnataka",
+    pincode: null,
+    contractStartDate: "2024-06-01",
+    contractEndDate: "2027-05-31",
+    status: "ACTIVE",
+    createdAt: null,
+    updatedAt: null,
+  },
+];

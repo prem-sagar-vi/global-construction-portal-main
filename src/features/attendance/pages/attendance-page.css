@@ -1,0 +1,390 @@
+.attendance-page {
+    padding: 20px;
+    background: #f5f7f8;
+    min-height: 100%;
+    color: #172033;
+    font-size: 13px;
+}
+
+.attendance-page * {
+    box-sizing: border-box;
+}
+
+.attendance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.attendance-title {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 750;
+}
+
+.attendance-subtitle {
+    margin-top: 6px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.attendance-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.attendance-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    background: white;
+    color: #172033;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.attendance-button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.attendance-button-primary {
+    background: #398b2b;
+    color: white;
+    border-color: #398b2b;
+}
+
+.attendance-summary {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.attendance-card,
+.attendance-panel {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+}
+
+.attendance-card {
+    padding: 20px;
+}
+
+.attendance-card-label {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.attendance-card-value {
+    margin-top: 12px;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.attendance-card-icon {
+    float: right;
+    color: #398b2b;
+    background: #e9f4e6;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.attendance-panel {
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+.attendance-filters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.attendance-field label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.attendance-field input,
+.attendance-field select,
+.attendance-table input,
+.attendance-table select {
+    width: 100%;
+    min-width: 0;
+    height: 38px;
+    padding: 0 10px;
+    border: 1px solid #dce1e7;
+    border-radius: 7px;
+    background: white;
+    color: #172033;
+    font-size: 12px;
+}
+
+.attendance-filter-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #e5e7eb;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.attendance-register-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.attendance-unsaved {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #f0fdf4;
+    color: #166534;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.attendance-unsaved.has-changes {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.attendance-table-wrap {
+    overflow-x: auto;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1050px;
+}
+
+.attendance-table th,
+.attendance-table td {
+    padding: 12px 10px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: middle;
+}
+
+.attendance-table th {
+    background: #fbfcfd;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.attendance-table td {
+    font-size: 12px;
+}
+
+.attendance-employee-name {
+    font-weight: 700;
+}
+
+.attendance-employee-code {
+    margin-top: 5px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.attendance-status {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.attendance-status-present {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.attendance-status-absent {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.attendance-status-half_day {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.attendance-status-leave,
+.attendance-status-holiday,
+.attendance-status-week_off {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.attendance-message {
+    margin-bottom: 14px;
+    padding: 12px 14px;
+    border-radius: 8px;
+}
+
+.attendance-error {
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.attendance-success {
+    background: #f0fdf4;
+    color: #166534;
+}
+
+.attendance-empty {
+    padding: 35px;
+    text-align: center;
+    color: #64748b;
+}
+
+@media (max-width: 1050px) {
+    .attendance-summary {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .attendance-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .attendance-page {
+        padding: 12px;
+    }
+
+    .attendance-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .attendance-summary,
+    .attendance-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .attendance-card {
+        padding: 14px;
+    }
+
+    .attendance-filter-footer,
+    .attendance-register-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* ==========================================
+   GLOBAL CONSTRUCTION - FULL WIDTH FIX
+   ========================================== */
+
+/* Remove the default Vite root width restriction */
+#root {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Allow the application layout to use available width */
+.app-shell {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
+
+/* Main content area */
+.app-main,
+.app-content,
+.main-content,
+.page-content {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* Attendance page */
+.attendance-page {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 12px !important;
+  box-sizing: border-box !important;
+}
+
+/* All attendance sections */
+.attendance-page .attendance-header,
+.attendance-page .attendance-summary,
+.attendance-page .attendance-panel {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Keep summary cards and filters properly distributed */
+.attendance-page .attendance-summary {
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+}
+
+.attendance-page .attendance-filters {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+/* Table should occupy the entire available width */
+.attendance-page .attendance-table-wrap {
+  width: 100% !important;
+  max-width: none !important;
+  overflow-x: auto !important;
+}
+
+.attendance-page .attendance-table {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+/* Responsive layout */
+@media (max-width: 1050px) {
+  .attendance-page .attendance-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .attendance-page .attendance-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .attendance-page .attendance-summary,
+  .attendance-page .attendance-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
