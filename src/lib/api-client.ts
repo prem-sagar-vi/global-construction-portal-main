@@ -1,7 +1,9 @@
 import axios from "axios";
 
 const apiBaseUrl = (
-  import.meta.env.VITE_API_URL ?? "http://localhost:8081/api"
+    import.meta.env.VITE_API_URL ?? "https://globalconstruction.onrender.com/api"
+
+  // import.meta.env.VITE_API_URL ?? "http://localhost:8081/api"
 ).replace(/\/+$/, "");
 
 export const apiClient = axios.create({
